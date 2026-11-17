@@ -1,0 +1,97 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Roventa</title>
+    <script type="importmap"></script>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/Roventa.styles.css" asp-append-version="true" />
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg site-header sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="/">
+                <i class="bi bi-car-front-fill"></i> رونتا کار
+            </a>
+
+            <button class="navbar-toggler border-0" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#mainNav">
+                <i class="bi bi-list text-white fs-2"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item"><a class="nav-link active" href="/">خانه</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/cars">لیست خودروها</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/pricing">تعرفه‌ها</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/about">درباره ما</a></li>
+                    <li class="nav-item"><a class="nav-link" href="/contact">تماس با ما</a></li>
+                </ul>
+
+                <div class="d-flex gap-2">
+                    <a href="/login" class="btn btn-ghost btn-sm">ورود</a>
+                    <a href="/register" class="btn btn-accent btn-sm">ثبت‌نام</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="container">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+     <footer class="site-footer mt-5"> 
+        <div class="container pt-5 pb-4">
+            <div class="row g-4">
+
+                <div class="col-md-4">
+                    <h5><i class="bi bi-car-front-fill" style="color:var(--accent)"></i> رونتا کار</h5>
+                    <p>اجاره خودرو با بهترین قیمت، تنوع بالا و تحویل در محل. سفری راحت و مطمئن را با ما تجربه کنید.</p>
+                </div>
+
+                <div class="col-6 col-md-2">
+                    <h6>دسترسی سریع</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><a href="/">خانه</a></li>
+                        <li class="mb-2"><a href="/cars">خودروها</a></li>
+                        <li class="mb-2"><a href="/pricing">تعرفه‌ها</a></li>
+                        <li class="mb-2"><a href="/faq">سوالات متداول</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-6 col-md-3">
+                    <h6>تماس با ما</h6>
+                    <ul class="list-unstyled">
+                        <li class="mb-2"><i class="bi bi-telephone ms-2" style="color:var(--accent)"></i>۰۲۱-۱۲۳۴۵۶۷۸</li>
+                        <li class="mb-2"><i class="bi bi-envelope ms-2" style="color:var(--accent)"></i>info@example.com</li>
+                        <li class="mb-2"><i class="bi bi-geo-alt ms-2" style="color:var(--accent)"></i>تهران، خیابان نمونه</li>
+                    </ul>
+                </div>
+
+                <div class="col-md-3">
+                    <h6>ما را دنبال کنید</h6>
+                    <div class="social">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-telegram"></i></a>
+                        <a href="#"><i class="bi bi-whatsapp"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="footer-bottom text-center py-3">
+            © ۱۴۰۵ رونتا کار | تمامی حقوق محفوظ است
+        </div>
+    </footer> 
+</body>
+  
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+
+</html>

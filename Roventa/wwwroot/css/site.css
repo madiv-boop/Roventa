@@ -1,0 +1,212 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+
+
+
+html,
+body,
+#root {
+    width: 100%;
+    min-height: 100%;
+    margin: 0;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+button {
+    font: inherit;
+}
+
+.background-text {
+  
+    font-size: clamp(22px, 6vw, 80px);
+    font-weight: bold;
+    text-shadow: 0 10px 25px rgba(192, 192, 192, 0.7);
+    color: #646464;
+    white-space: nowrap;
+    margin-left: 1%;
+    margin-right: 9%;
+    margin-top: 21%;
+    font-family: myfont;
+}
+
+@font-face {
+    font-family: 'myfont';
+    src: url('../font/myfont.otf') format('opentype');
+}
+:root {
+    --charcoal: #1f2328;
+    --charcoal-2: #2b3036;
+    --navy: #0b1f3a;
+    --navy-2: #12305a;
+    --accent: #e0b04c;
+    --text-soft: #aab4c3;
+}
+
+body {
+    font-family: Vazirmatn, Tahoma, sans-serif;
+    background: #f4f6f9;
+}
+
+/* ===== هدر ===== */
+.site-header {
+    background: linear-gradient(135deg, var(--charcoal) 0%, var(--navy) 100%);
+    border-bottom: 3px solid var(--accent);
+    box-shadow: 0 4px 18px rgba(0,0,0,.35);
+}
+
+    .site-header .navbar-brand {
+        color: #fff;
+        font-weight: 800;
+        letter-spacing: .5px;
+    }
+
+        .site-header .navbar-brand i {
+            color: var(--accent);
+        }
+
+    .site-header .nav-link {
+        color: #d5dbe6;
+        padding: .6rem 1rem;
+        position: relative;
+        transition: .25s;
+    }
+
+        .site-header .nav-link:hover,
+        .site-header .nav-link.active {
+            color: #fff;
+        }
+
+        .site-header .nav-link::after {
+            content: "";
+            position: absolute;
+            bottom: 2px;
+            right: 1rem;
+            width: 0;
+            height: 2px;
+            background: var(--accent);
+            transition: .3s;
+        }
+
+        .site-header .nav-link:hover::after,
+        .site-header .nav-link.active::after {
+            width: calc(100% - 2rem);
+        }
+
+.btn-accent {
+    background: var(--accent);
+    color: var(--charcoal);
+    font-weight: 700;
+    border: 0;
+    border-radius: 50px;
+    padding: .4rem 1.2rem;
+}
+
+    .btn-accent:hover {
+        background: #f0c566;
+        color: var(--charcoal);
+    }
+
+.btn-ghost {
+    border: 1px solid rgba(255,255,255,.4);
+    color: #fff;
+    border-radius: 50px;
+    padding: .4rem 1.2rem;
+}
+
+    .btn-ghost:hover {
+        background: rgba(255,255,255,.12);
+        color: #fff;
+    }
+
+/* ===== فوتر ===== */
+.site-footer {
+    background: linear-gradient(180deg, var(--navy) 0%, var(--charcoal) 100%);
+    color: var(--text-soft);
+    border-top: 3px solid var(--accent);
+}
+
+    .site-footer h5, .site-footer h6 {
+        color: #fff;
+        font-weight: 700;
+        margin-bottom: 1rem;
+    }
+
+        .site-footer h6::after {
+            content: "";
+            display: block;
+            width: 32px;
+            height: 2px;
+            background: var(--accent);
+            margin-top: .5rem;
+        }
+
+    .site-footer a {
+        color: var(--text-soft);
+        text-decoration: none;
+        transition: .25s;
+    }
+
+        .site-footer a:hover {
+            color: var(--accent);
+            padding-right: 4px;
+        }
+
+    .site-footer .social a {
+        display: inline-flex;
+        width: 40px;
+        height: 40px;
+        align-items: center;
+        justify-content: center;
+        background: rgba(255,255,255,.07);
+        border-radius: 50%;
+        color: #fff;
+        margin-left: .5rem;
+        font-size: 1.1rem;
+    }
+
+        .site-footer .social a:hover {
+            background: var(--accent);
+            color: var(--charcoal);
+            transform: translateY(-3px);
+        }
+
+.footer-bottom {
+    background: rgba(0,0,0,.25);
+    font-size: .85rem;
+}
+
+
+
