@@ -207,6 +207,16 @@ body {
     background: rgba(0,0,0,.25);
     font-size: .85rem;
 }
-
-
+.txt-slide {
+    font-family: myfont;
+    font-size: clamp(8px, 2.5vw, 40px);
+    background-color: rgb(12, 31, 58);
+    padding: 1.5%;
+    box-shadow: 0 15px 35px rgb(12, 31, 58);
+    color: #e0b04c;
+    
+}
+#carouselExampleAutoplaying {
+    box-shadow: 0 15px 35px rgb(12, 31, 58);
+}
 
