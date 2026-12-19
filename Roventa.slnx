@@ -1,3 +1,4 @@
 <Solution>
+  <Project Path="Roventa.Database/Roventa.Database.csproj" Id="338eb2d9-f3e8-4c8d-8a82-ce8f489bb9b4" />
   <Project Path="Roventa/Roventa.csproj" />
 </Solution>
