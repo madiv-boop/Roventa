@@ -6,7 +6,7 @@ const text = document.querySelector(".background-text");
 
 text.animate(
     [
-        { transform: "translateX(-100px)", opacity: 0 },
+        { transform: "translateX(-10px)", opacity: 0 },
         { transform: "translateX(0)", opacity: 1 }
     ],
     {
