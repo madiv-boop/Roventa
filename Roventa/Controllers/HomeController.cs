@@ -1,5 +1,4 @@
 using Microsoft.AspNetCore.Mvc;
-using Roventa.Database.Models;
 using Roventa.Models;
 using System.Diagnostics;
 
@@ -9,7 +8,7 @@ namespace Roventa.Controllers
     {
         public IActionResult Index()
         {
-            var context = new RoventaContext();
+            var context = new Roventa.Database.Models.RoventaContext();
             var services = context.Services.ToList();
             return View(services);
         }

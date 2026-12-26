@@ -13,7 +13,9 @@ public partial class RoventaContext : DbContext
         : base(options)
     {
     }
-    
+    public RoventaContext()
+    {
+    }
     public virtual DbSet<Car> Cars { get; set; }
 
     public virtual DbSet<Category> Categories { get; set; }
